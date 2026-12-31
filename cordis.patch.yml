@@ -1,0 +1,4 @@
+- insert:
+    - id: design-muse
+      name: dsh-design-muse
+      config: {}
