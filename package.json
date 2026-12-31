@@ -1,0 +1,55 @@
+{
+  "name": "dsh-design-muse",
+  "version": "1.0.0",
+  "description": "Design Muse turns a design brief into three distinct creative directions with insight, concept, palette, visual language and headline copy.",
+  "type": "module",
+  "main": "./index.js",
+  "author": "design-muse-lab",
+  "license": "MIT",
+  "homepage": "https://github.com/design-muse-lab/dsh-design-muse#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/design-muse-lab/dsh-design-muse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/design-muse-lab/dsh-design-muse/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "design",
+    "ideation",
+    "inspiration",
+    "creative-direction"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  }
+}
